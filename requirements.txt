@@ -1,0 +1,7 @@
+pandas
+numpy
+matplotlib
+yfinance
+scikit-learn
+streamlit
+tensorflow==2.12.0
